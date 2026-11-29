@@ -1758,6 +1758,45 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-11-27T02:19:53.433Z"
+    },
+    {
+      "id": "reserva-008",
+      "tipo": "passos",
+      "kicker": "Seus direitos",
+      "titulo": [
+        "Sofreu",
+        "transfobia?"
+      ],
+      "itens": [
+        {
+          "titulo": "Se estiver em perigo, ligue 190",
+          "texto": "Sua segurança vem primeiro"
+        },
+        {
+          "titulo": "Guarde provas",
+          "texto": "Prints, áudios, nomes de testemunhas"
+        },
+        {
+          "titulo": "Registre a ocorrência",
+          "texto": "Na delegacia ou pela delegacia online"
+        },
+        {
+          "titulo": "Denuncie também no Disque 100",
+          "texto": "Funciona todos os dias"
+        },
+        {
+          "titulo": "Busque apoio",
+          "texto": "Defensoria Pública e coletivos da sua cidade"
+        }
+      ],
+      "destaque": {
+        "forte": "Informação geral, não é orientação jurídica.",
+        "texto": "Você não está sozinho."
+      },
+      "legenda": "Ninguém deveria passar por isso. Mas, se acontecer, saber o caminho ajuda: segurança primeiro, depois provas e denúncia.\n\nCompartilha. Pode ajudar alguém hoje 💙\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #direitos",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-11-29T03:51:25.490Z"
     }
   ],
   "abastecer": {
@@ -1765,7 +1804,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-11-27T02:19:53.433Z"
+      "ultimaVez": "2026-11-29T03:51:25.490Z"
     },
     "portal": {
       "ativa": true,
