@@ -1293,6 +1293,43 @@
       "postado": false,
       "abastecidoEm": "2026-11-20T08:08:52.831Z",
       "criadoEm": "2026-11-29T03:51:27.721Z"
+    },
+    {
+      "id": "post123",
+      "tipo": "lista",
+      "kicker": "No portal",
+      "titulo": [
+        "Atendimento trans",
+        "no Rio Grande do Sul"
+      ],
+      "subtitulo": "12 indicações da comunidade no estado",
+      "itens": [
+        {
+          "emoji": "🏥",
+          "titulo": "Ambulatórios trans: 6",
+          "texto": "Porto Alegre, Lajeado e Santa Maria"
+        },
+        {
+          "emoji": "🩺",
+          "titulo": "Cirurgiões (mastectomia): 6",
+          "texto": "Porto Alegre"
+        },
+        {
+          "emoji": "✅",
+          "titulo": "8 atendem pelo SUS",
+          "texto": "Entre as indicações do estado"
+        }
+      ],
+      "destaque": {
+        "forte": "Indicações feitas pela comunidade.",
+        "texto": "Confirme o contato antes de ir."
+      },
+      "legenda": "Procurando atendimento trans no Rio Grande do Sul? 📍\n\nO portal reúne 12 indicações no estado, feitas pela própria comunidade:\n🏥 Ambulatórios trans: 6\n🩺 Cirurgiões (mastectomia): 6\n✅ 8 atendem pelo SUS\n\nContatos e convênios podem mudar: confirme direto com o serviço antes de ir.\n\nConhece um serviço que não está no portal? Indica lá 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #ambulatoriotrans",
+      "portalChave": "portal-uf-RS",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-11-13T19:36:15.529Z",
+      "criadoEm": "2026-12-01T11:58:38.992Z"
     }
   ],
   "rascunhosAuto": {
@@ -1300,7 +1337,7 @@
     "aCadaDias": 2,
     "quantidade": 1,
     "aprovar": false,
-    "ultimaVez": "2026-11-29T03:51:27.721Z"
+    "ultimaVez": "2026-12-01T11:58:38.992Z"
   },
   "agenda": {
     "dias": [
