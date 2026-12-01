@@ -1797,6 +1797,24 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-11-29T03:51:25.490Z"
+    },
+    {
+      "id": "reserva-009",
+      "tipo": "capa",
+      "kicker": "SUS",
+      "titulo": [
+        "O SUS tem processo",
+        "transexualizador"
+      ],
+      "subtitulo": "Acolhimento, acompanhamento e cirurgias",
+      "destaque": {
+        "forte": "Comece pela UBS mais perto de você.",
+        "texto": "Lista de ambulatórios no portal."
+      },
+      "legenda": "O processo transexualizador do SUS existe desde 2008 e foi ampliado em 2013. Ele inclui acompanhamento com equipe e, em alguns serviços, cirurgias.\n\nO primeiro passo costuma ser a UBS. No portal tem uma lista de ambulatórios trans por estado 🔗 Link na bio.\n\nMe segue aí, galera 💙\n\n#transmasc #homemtrans #transmasculino #transbrasil #sus",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-01T11:58:36.535Z"
     }
   ],
   "abastecer": {
@@ -1804,7 +1822,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-11-29T03:51:25.490Z"
+      "ultimaVez": "2026-12-01T11:58:36.535Z"
     },
     "portal": {
       "ativa": true,
