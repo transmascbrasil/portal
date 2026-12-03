@@ -1815,6 +1815,45 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-01T11:58:36.535Z"
+    },
+    {
+      "id": "reserva-010",
+      "tipo": "lista",
+      "kicker": "Serviço público",
+      "titulo": [
+        "Nome social",
+        "no serviço público"
+      ],
+      "itens": [
+        {
+          "emoji": "🏛️",
+          "titulo": "Órgãos federais aceitam",
+          "texto": "Decreto federal de 2016"
+        },
+        {
+          "emoji": "🪪",
+          "titulo": "Peça no cadastro",
+          "texto": "Ele aparece no crachá e nos sistemas"
+        },
+        {
+          "emoji": "🏙️",
+          "titulo": "Estados e cidades",
+          "texto": "Muitos têm leis próprias"
+        },
+        {
+          "emoji": "📣",
+          "titulo": "Recusaram?",
+          "texto": "Procure a ouvidoria do órgão"
+        }
+      ],
+      "destaque": {
+        "forte": "Informação geral.",
+        "texto": "Regras locais podem variar."
+      },
+      "legenda": "Desde 2016, um decreto federal garante o uso do nome social em órgãos da administração pública federal. Muitos estados e cidades também têm regras próprias.\n\nConhece a regra da sua cidade? Conta aqui 👇\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #nomesocial",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-03T12:45:35.833Z"
     }
   ],
   "abastecer": {
@@ -1822,7 +1861,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-01T11:58:36.535Z"
+      "ultimaVez": "2026-12-03T12:45:35.833Z"
     },
     "portal": {
       "ativa": true,
@@ -1930,7 +1969,7 @@
         }
       },
       "novidadesDesde": "2026-10-20T19:47:55.233Z",
-      "ultimaVez": "2026-12-02T10:16:12.479Z",
+      "ultimaVez": "2026-12-03T12:45:35.833Z",
       "ultimoResultado": "171 indicações lidas; 0 ideia(s) nova(s)."
     }
   }
