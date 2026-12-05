@@ -1854,6 +1854,45 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-03T12:45:35.833Z"
+    },
+    {
+      "id": "reserva-011",
+      "tipo": "checklist",
+      "kicker": "Saúde",
+      "titulo": [
+        "Check-up",
+        "do ano"
+      ],
+      "itens": [
+        {
+          "titulo": "Consulta com clínico geral",
+          "texto": "Um olhar pra saúde como um todo"
+        },
+        {
+          "titulo": "Dentista",
+          "texto": "Pelo menos uma vez por ano"
+        },
+        {
+          "titulo": "Vacinas em dia",
+          "texto": "Confira sua caderneta no posto"
+        },
+        {
+          "titulo": "Exames que a equipe pedir",
+          "texto": "Ela sabe o que faz sentido pra você"
+        },
+        {
+          "titulo": "Saúde mental",
+          "texto": "Também entra no check-up"
+        }
+      ],
+      "destaque": {
+        "forte": "Informação geral, não é orientação médica.",
+        "texto": "Siga sempre a sua equipe de saúde."
+      },
+      "legenda": "Cuidar da transição é importante, mas o resto do corpo também precisa de atenção. Que tal marcar um check-up?\n\nNo SUS, comece pela UBS do seu bairro.\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #saudetrans",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-05T18:32:05.511Z"
     }
   ],
   "abastecer": {
@@ -1861,7 +1900,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-03T12:45:35.833Z"
+      "ultimaVez": "2026-12-05T18:32:05.511Z"
     },
     "portal": {
       "ativa": true,
@@ -1969,7 +2008,7 @@
         }
       },
       "novidadesDesde": "2026-10-20T19:47:55.233Z",
-      "ultimaVez": "2026-12-04T18:34:05.439Z",
+      "ultimaVez": "2026-12-05T18:32:05.511Z",
       "ultimoResultado": "171 indicações lidas; 0 ideia(s) nova(s)."
     }
   }
