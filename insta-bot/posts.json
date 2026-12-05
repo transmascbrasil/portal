@@ -1371,6 +1371,43 @@
       "postado": false,
       "abastecidoEm": "2026-11-22T10:01:46.896Z",
       "criadoEm": "2026-12-03T12:45:38.995Z"
+    },
+    {
+      "id": "post124",
+      "tipo": "lista",
+      "kicker": "No portal",
+      "titulo": [
+        "Atendimento trans",
+        "na Bahia"
+      ],
+      "subtitulo": "7 indicações da comunidade no estado",
+      "itens": [
+        {
+          "emoji": "🏥",
+          "titulo": "Ambulatórios trans: 4",
+          "texto": "Salvador"
+        },
+        {
+          "emoji": "🩺",
+          "titulo": "Cirurgiões (mastectomia): 3",
+          "texto": "Salvador e Bahia"
+        },
+        {
+          "emoji": "✅",
+          "titulo": "7 atendem pelo SUS",
+          "texto": "Entre as indicações do estado"
+        }
+      ],
+      "destaque": {
+        "forte": "Indicações feitas pela comunidade.",
+        "texto": "Confirme o contato antes de ir."
+      },
+      "legenda": "Procurando atendimento trans na Bahia? 📍\n\nO portal reúne 7 indicações no estado, feitas pela própria comunidade:\n🏥 Ambulatórios trans: 4\n🩺 Cirurgiões (mastectomia): 3\n✅ 7 atendem pelo SUS\n\nContatos e convênios podem mudar: confirme direto com o serviço antes de ir.\n\nConhece um serviço que não está no portal? Indica lá 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #ambulatoriotrans",
+      "portalChave": "portal-uf-BA",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-11-13T19:36:15.529Z",
+      "criadoEm": "2026-12-05T18:32:08.077Z"
     }
   ],
   "rascunhosAuto": {
@@ -1378,7 +1415,7 @@
     "aCadaDias": 2,
     "quantidade": 1,
     "aprovar": false,
-    "ultimaVez": "2026-12-03T12:45:38.995Z"
+    "ultimaVez": "2026-12-05T18:32:08.077Z"
   },
   "agenda": {
     "dias": [
