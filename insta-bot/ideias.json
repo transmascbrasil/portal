@@ -1893,6 +1893,45 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-05T18:32:05.511Z"
+    },
+    {
+      "id": "reserva-012",
+      "tipo": "lista",
+      "kicker": "Saúde mental",
+      "titulo": [
+        "Dia difícil?",
+        "Busque apoio"
+      ],
+      "itens": [
+        {
+          "emoji": "📞",
+          "titulo": "CVV: ligue 188",
+          "texto": "Gratuito, 24 horas, todos os dias"
+        },
+        {
+          "emoji": "💬",
+          "titulo": "Converse com alguém de confiança",
+          "texto": "Amigos, família escolhida, comunidade"
+        },
+        {
+          "emoji": "🏥",
+          "titulo": "CAPS e UBS",
+          "texto": "Atendimento em saúde mental pelo SUS"
+        },
+        {
+          "emoji": "🚨",
+          "titulo": "Em risco agora?",
+          "texto": "Ligue 192 (SAMU) ou vá a um pronto-socorro"
+        }
+      ],
+      "destaque": {
+        "forte": "Pedir ajuda é força, não fraqueza.",
+        "texto": "Você importa."
+      },
+      "legenda": "Tem dias que pesam mais. Você não precisa passar por eles sozinho.\n\nO CVV atende de graça, 24 horas, pelo 188 ou pelo site cvv.org.br. Em risco imediato, ligue 192.\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #saudemental",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-07T23:28:13.179Z"
     }
   ],
   "abastecer": {
@@ -1900,7 +1939,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-05T18:32:05.511Z"
+      "ultimaVez": "2026-12-07T23:28:13.179Z"
     },
     "portal": {
       "ativa": true,
@@ -2008,7 +2047,7 @@
         }
       },
       "novidadesDesde": "2026-10-20T19:47:55.233Z",
-      "ultimaVez": "2026-12-06T18:24:43.032Z",
+      "ultimaVez": "2026-12-07T23:28:13.179Z",
       "ultimoResultado": "171 indicações lidas; 0 ideia(s) nova(s)."
     }
   }
