@@ -1408,6 +1408,46 @@
       "postado": false,
       "abastecidoEm": "2026-11-13T19:36:15.529Z",
       "criadoEm": "2026-12-05T18:32:08.077Z"
+    },
+    {
+      "id": "reserva-006",
+      "tipo": "checklist",
+      "kicker": "Depois de retificar",
+      "titulo": [
+        "Documentos pra",
+        "atualizar"
+      ],
+      "itens": [
+        {
+          "titulo": "RG e CPF",
+          "texto": "Comece por eles"
+        },
+        {
+          "titulo": "Título de eleitor",
+          "texto": "Na Justiça Eleitoral"
+        },
+        {
+          "titulo": "CNH e carteira de trabalho",
+          "texto": "Detran e app da Carteira Digital"
+        },
+        {
+          "titulo": "Banco e cartões",
+          "texto": "Leve a certidão nova"
+        },
+        {
+          "titulo": "Passaporte, plano de saúde e escola",
+          "texto": "E o que mais tiver seu nome"
+        }
+      ],
+      "destaque": {
+        "forte": "Leve sempre a certidão nova.",
+        "texto": "Cada órgão tem seu próprio pedido."
+      },
+      "legenda": "Retificou? Parabéns 🎉 Agora vem a parte de atualizar o resto dos documentos. Faz uma lista e vai riscando um por um, sem pressa.\n\nSalva esse post pra não esquecer nenhum.\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #retificacao",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-11-24T20:26:19.128Z",
+      "criadoEm": "2026-12-07T23:28:15.930Z"
     }
   ],
   "rascunhosAuto": {
@@ -1415,7 +1455,7 @@
     "aCadaDias": 2,
     "quantidade": 1,
     "aprovar": false,
-    "ultimaVez": "2026-12-05T18:32:08.077Z"
+    "ultimaVez": "2026-12-07T23:28:15.930Z"
   },
   "agenda": {
     "dias": [
