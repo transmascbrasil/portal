@@ -1932,6 +1932,37 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-07T23:28:13.179Z"
+    },
+    {
+      "id": "reserva-013",
+      "tipo": "mito",
+      "kicker": "Mito ou verdade",
+      "titulo": [
+        "Hormônio por",
+        "conta própria"
+      ],
+      "itens": [
+        {
+          "titulo": "Dá pra começar sem médico, é igual",
+          "texto": "Sem acompanhamento você não sabe se está tudo bem"
+        },
+        {
+          "titulo": "Mais dose deixa mais rápido",
+          "texto": "Dose errada traz riscos e não acelera a transição"
+        },
+        {
+          "titulo": "Exame é frescura",
+          "texto": "Os exames mostram como o seu corpo está respondendo"
+        }
+      ],
+      "destaque": {
+        "forte": "Informação geral, não é orientação médica.",
+        "texto": "Procure um ambulatório ou endocrinologista."
+      },
+      "legenda": "A pressa é compreensível, mas hormônio sem acompanhamento pode trazer riscos sérios.\n\nNo portal tem uma lista de ambulatórios trans e profissionais indicados pela comunidade 🔗 Link na bio.\n\nMe segue aí, galera 💙\n\n#transmasc #homemtrans #transmasculino #transbrasil #hormonizacao",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-10T00:28:39.687Z"
     }
   ],
   "abastecer": {
@@ -1939,7 +1970,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-07T23:28:13.179Z"
+      "ultimaVez": "2026-12-10T00:28:39.687Z"
     },
     "portal": {
       "ativa": true,
@@ -2047,7 +2078,7 @@
         }
       },
       "novidadesDesde": "2026-10-20T19:47:55.233Z",
-      "ultimaVez": "2026-12-08T21:39:39.863Z",
+      "ultimaVez": "2026-12-10T00:28:39.687Z",
       "ultimoResultado": "171 indicações lidas; 0 ideia(s) nova(s)."
     }
   }
