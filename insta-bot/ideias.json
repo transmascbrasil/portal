@@ -1963,6 +1963,41 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-10T00:28:39.687Z"
+    },
+    {
+      "id": "reserva-014",
+      "tipo": "passos",
+      "kicker": "Hormonização",
+      "titulo": [
+        "Primeira consulta",
+        "de hormonização"
+      ],
+      "itens": [
+        {
+          "titulo": "Leve suas dúvidas anotadas",
+          "texto": "Na hora a gente esquece"
+        },
+        {
+          "titulo": "Conte seu histórico de saúde",
+          "texto": "Remédios, alergias, cirurgias"
+        },
+        {
+          "titulo": "Pergunte sobre exames",
+          "texto": "Quais e de quanto em quanto tempo"
+        },
+        {
+          "titulo": "Combine o retorno",
+          "texto": "O acompanhamento é contínuo"
+        }
+      ],
+      "destaque": {
+        "forte": "Informação geral, não é orientação médica.",
+        "texto": "Siga sempre a sua equipe de saúde."
+      },
+      "legenda": "A primeira consulta pode dar um frio na barriga. Ir com as perguntas anotadas ajuda muito.\n\nSalva esse post e leva no dia 📋\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #hormonizacao",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-12T02:58:17.136Z"
     }
   ],
   "abastecer": {
@@ -1970,7 +2005,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-10T00:28:39.687Z"
+      "ultimaVez": "2026-12-12T02:58:17.136Z"
     },
     "portal": {
       "ativa": true,
