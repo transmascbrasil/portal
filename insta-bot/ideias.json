@@ -1998,6 +1998,46 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-12T02:58:17.136Z"
+    },
+    {
+      "id": "reserva-015",
+      "tipo": "lista",
+      "kicker": "Prevenção",
+      "titulo": [
+        "Prevenção",
+        "combinada"
+      ],
+      "subtitulo": "Cuidar da saúde sexual também é autocuidado",
+      "itens": [
+        {
+          "emoji": "🩺",
+          "titulo": "Testagem no SUS",
+          "texto": "Nos CTAs e em muitas UBS, de graça"
+        },
+        {
+          "emoji": "🛡️",
+          "titulo": "Camisinha",
+          "texto": "Distribuída de graça nos postos"
+        },
+        {
+          "emoji": "💊",
+          "titulo": "PrEP e PEP",
+          "texto": "Pergunte se fazem sentido pra você"
+        },
+        {
+          "emoji": "🗣️",
+          "titulo": "Fale abertamente com a equipe",
+          "texto": "Sem vergonha, é saúde"
+        }
+      ],
+      "destaque": {
+        "forte": "Informação geral, não é orientação médica.",
+        "texto": "Converse com a sua equipe de saúde."
+      },
+      "legenda": "Prevenção combinada é usar mais de uma forma de se proteger. O SUS oferece testagem, camisinha, PrEP e PEP.\n\nProcure o CTA ou a UBS mais perto de você.\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #saude",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-14T05:48:18.499Z"
     }
   ],
   "abastecer": {
@@ -2005,7 +2045,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-12T02:58:17.136Z"
+      "ultimaVez": "2026-12-14T05:48:18.499Z"
     },
     "portal": {
       "ativa": true,
@@ -2113,7 +2153,7 @@
         }
       },
       "novidadesDesde": "2026-10-20T19:47:55.233Z",
-      "ultimaVez": "2026-12-13T01:41:36.774Z",
+      "ultimaVez": "2026-12-14T05:48:18.499Z",
       "ultimoResultado": "171 indicações lidas; 0 ideia(s) nova(s)."
     }
   }
