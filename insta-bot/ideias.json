@@ -2038,6 +2038,46 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-14T05:48:18.499Z"
+    },
+    {
+      "id": "reserva-016",
+      "tipo": "lista",
+      "kicker": "Autocuidado",
+      "titulo": [
+        "Pequenos cuidados,",
+        "grande diferença"
+      ],
+      "itens": [
+        {
+          "emoji": "💧",
+          "titulo": "Beba água",
+          "texto": "O corpo agradece"
+        },
+        {
+          "emoji": "😴",
+          "titulo": "Durma bem",
+          "texto": "Descanso também é saúde"
+        },
+        {
+          "emoji": "🚶",
+          "titulo": "Mexa o corpo",
+          "texto": "Do jeito que fizer bem pra você"
+        },
+        {
+          "emoji": "🍽️",
+          "titulo": "Coma com calma",
+          "texto": "Sem culpa, sem pressa"
+        },
+        {
+          "emoji": "📵",
+          "titulo": "Dê uma pausa nas redes",
+          "texto": "Comparação cansa"
+        }
+      ],
+      "legenda": "Às vezes o autocuidado está nas coisas mais simples do dia a dia.\n\nQual desses você quer praticar essa semana? 👇\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #autocuidado",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-16T19:44:16.453Z"
     }
   ],
   "abastecer": {
@@ -2045,7 +2085,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-14T05:48:18.499Z"
+      "ultimaVez": "2026-12-16T19:44:16.453Z"
     },
     "portal": {
       "ativa": true,
