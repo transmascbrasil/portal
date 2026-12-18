@@ -2078,6 +2078,45 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-16T19:44:16.453Z"
+    },
+    {
+      "id": "reserva-017",
+      "tipo": "lista",
+      "kicker": "Saúde",
+      "titulo": [
+        "Vacina",
+        "em dia"
+      ],
+      "itens": [
+        {
+          "emoji": "💉",
+          "titulo": "Confira sua caderneta",
+          "texto": "No posto ou no app do SUS"
+        },
+        {
+          "emoji": "📄",
+          "titulo": "Perdeu a caderneta?",
+          "texto": "O posto ajuda a refazer"
+        },
+        {
+          "emoji": "🗓️",
+          "titulo": "Algumas vacinas têm reforço",
+          "texto": "Pergunte quais faltam pra você"
+        },
+        {
+          "emoji": "🪪",
+          "titulo": "Use seu nome social",
+          "texto": "Inclusive no cadastro de vacinação"
+        }
+      ],
+      "destaque": {
+        "forte": "Informação geral, não é orientação médica.",
+        "texto": "Vacinas são de graça no SUS."
+      },
+      "legenda": "Vacina não é só coisa de criança. Dá uma passada no posto e confere o que está faltando.\n\nE lembra: você pode pedir para usar o nome social no cadastro.\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #saude",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-18T20:24:28.811Z"
     }
   ],
   "abastecer": {
@@ -2085,7 +2124,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-16T19:44:16.453Z"
+      "ultimaVez": "2026-12-18T20:24:28.811Z"
     },
     "portal": {
       "ativa": true,
@@ -2193,7 +2232,7 @@
         }
       },
       "novidadesDesde": "2026-10-20T19:47:55.233Z",
-      "ultimaVez": "2026-12-18T00:03:49.253Z",
+      "ultimaVez": "2026-12-18T20:24:28.811Z",
       "ultimoResultado": "171 indicações lidas; 0 ideia(s) nova(s)."
     }
   }
