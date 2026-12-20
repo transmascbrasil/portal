@@ -2117,6 +2117,41 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-18T20:24:28.811Z"
+    },
+    {
+      "id": "reserva-018",
+      "tipo": "lista",
+      "kicker": "Saúde",
+      "titulo": [
+        "Cuide do",
+        "sorriso"
+      ],
+      "itens": [
+        {
+          "emoji": "🦷",
+          "titulo": "Dentista uma vez por ano",
+          "texto": "Ou quando sentir algo diferente"
+        },
+        {
+          "emoji": "🪥",
+          "titulo": "Escove depois das refeições",
+          "texto": "E use fio dental"
+        },
+        {
+          "emoji": "🏥",
+          "titulo": "Tem dentista no SUS",
+          "texto": "Pergunte na sua UBS"
+        },
+        {
+          "emoji": "🎓",
+          "titulo": "Faculdades de odontologia",
+          "texto": "Muitas atendem de graça ou barato"
+        }
+      ],
+      "legenda": "Saúde bucal também é saúde. E dá pra cuidar sem gastar muito: muitas UBS têm dentista e várias faculdades atendem a comunidade.\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #autocuidado",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-20T22:39:41.354Z"
     }
   ],
   "abastecer": {
@@ -2124,7 +2159,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-18T20:24:28.811Z"
+      "ultimaVez": "2026-12-20T22:39:41.354Z"
     },
     "portal": {
       "ativa": true,
