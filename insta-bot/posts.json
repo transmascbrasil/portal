@@ -1637,6 +1637,38 @@
       "postado": false,
       "abastecidoEm": "2026-12-01T11:58:36.535Z",
       "criadoEm": "2026-12-20T22:39:43.631Z"
+    },
+    {
+      "id": "post128",
+      "tipo": "lista",
+      "kicker": "No portal",
+      "titulo": [
+        "Atendimento trans",
+        "na Paraíba"
+      ],
+      "subtitulo": "3 indicações da comunidade no estado",
+      "itens": [
+        {
+          "emoji": "🏥",
+          "titulo": "Ambulatórios trans: 3",
+          "texto": "João Pessoa e Campina Grande"
+        },
+        {
+          "emoji": "✅",
+          "titulo": "3 atendem pelo SUS",
+          "texto": "Entre as indicações do estado"
+        }
+      ],
+      "destaque": {
+        "forte": "Indicações feitas pela comunidade.",
+        "texto": "Confirme o contato antes de ir."
+      },
+      "legenda": "Procurando atendimento trans na Paraíba? 📍\n\nO portal reúne 3 indicações no estado, feitas pela própria comunidade:\n🏥 Ambulatórios trans: 3\n✅ 3 atendem pelo SUS\n\nContatos e convênios podem mudar: confirme direto com o serviço antes de ir.\n\nConhece um serviço que não está no portal? Indica lá 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #ambulatoriotrans",
+      "portalChave": "portal-uf-PB",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-11-13T19:36:15.529Z",
+      "criadoEm": "2026-12-23T02:40:34.240Z"
     }
   ],
   "rascunhosAuto": {
@@ -1644,7 +1676,7 @@
     "aCadaDias": 2,
     "quantidade": 1,
     "aprovar": false,
-    "ultimaVez": "2026-12-20T22:39:43.631Z"
+    "ultimaVez": "2026-12-23T02:40:34.240Z"
   },
   "agenda": {
     "dias": [
