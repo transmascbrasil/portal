@@ -2152,6 +2152,42 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-20T22:39:41.354Z"
+    },
+    {
+      "id": "reserva-019",
+      "tipo": "checklist",
+      "kicker": "Binder",
+      "titulo": [
+        "Não use para",
+        "comprimir"
+      ],
+      "subtitulo": "Esses itens podem machucar",
+      "itens": [
+        {
+          "titulo": "Fita adesiva",
+          "texto": "Pode ferir a pele"
+        },
+        {
+          "titulo": "Faixa elástica",
+          "texto": "Aperta demais e dificulta respirar"
+        },
+        {
+          "titulo": "Binder menor que o seu tamanho",
+          "texto": "Mais apertado não é melhor"
+        },
+        {
+          "titulo": "Dois binders de uma vez",
+          "texto": "Pressão em excesso"
+        }
+      ],
+      "destaque": {
+        "forte": "Informação geral, não é orientação médica.",
+        "texto": "Sentiu dor ou falta de ar? Tire na hora."
+      },
+      "legenda": "Na vontade de ficar com o peito mais reto, muita gente acaba usando coisas que machucam. Seu corpo merece cuidado.\n\nUse um binder do seu tamanho, faça pausas e escute os sinais do corpo.\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #binder",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-23T02:40:32.055Z"
     }
   ],
   "abastecer": {
@@ -2159,7 +2195,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-20T22:39:41.354Z"
+      "ultimaVez": "2026-12-23T02:40:32.055Z"
     },
     "portal": {
       "ativa": true,
