@@ -2188,6 +2188,45 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-23T02:40:32.055Z"
+    },
+    {
+      "id": "reserva-020",
+      "tipo": "lista",
+      "kicker": "Corpo",
+      "titulo": [
+        "Atividade física",
+        "sem estresse"
+      ],
+      "itens": [
+        {
+          "emoji": "🏃",
+          "titulo": "Comece devagar",
+          "texto": "Constância vale mais que intensidade"
+        },
+        {
+          "emoji": "🎧",
+          "titulo": "Escolha algo que você curta",
+          "texto": "Dança, bike, caminhada"
+        },
+        {
+          "emoji": "🩱",
+          "titulo": "Roupas que te deixam à vontade",
+          "texto": "Conforto ajuda a voltar"
+        },
+        {
+          "emoji": "⚠️",
+          "titulo": "Binder e exercício",
+          "texto": "Em geral, o ideal é não treinar com ele"
+        }
+      ],
+      "destaque": {
+        "forte": "Informação geral, não é orientação médica.",
+        "texto": "Siga a orientação da sua equipe."
+      },
+      "legenda": "Movimentar o corpo pode ser um jeito de se reconectar com ele. Vai no seu ritmo e do jeito que for confortável pra você.\n\nQual atividade você mais gosta? 👇\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #saudetrans",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-25T08:47:14.029Z"
     }
   ],
   "abastecer": {
@@ -2195,7 +2234,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-23T02:40:32.055Z"
+      "ultimaVez": "2026-12-25T08:47:14.029Z"
     },
     "portal": {
       "ativa": true,
