@@ -2227,6 +2227,46 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-25T08:47:14.029Z"
+    },
+    {
+      "id": "reserva-021",
+      "tipo": "lista",
+      "kicker": "Pele",
+      "titulo": [
+        "Pele e",
+        "hormônio"
+      ],
+      "subtitulo": "Mudanças são comuns no começo",
+      "itens": [
+        {
+          "emoji": "🧼",
+          "titulo": "Lave o rosto 2 vezes ao dia",
+          "texto": "Com sabonete suave"
+        },
+        {
+          "emoji": "🧴",
+          "titulo": "Hidratante leve",
+          "texto": "Mesmo pra pele oleosa"
+        },
+        {
+          "emoji": "☀️",
+          "titulo": "Protetor solar",
+          "texto": "Todo dia, até nublado"
+        },
+        {
+          "emoji": "🩺",
+          "titulo": "Acne forte?",
+          "texto": "Fale com a sua equipe ou um dermatologista"
+        }
+      ],
+      "destaque": {
+        "forte": "Informação geral, não é orientação médica.",
+        "texto": "Cada pele reage de um jeito."
+      },
+      "legenda": "Muita gente percebe a pele mais oleosa e espinhas no começo da hormonização. Uma rotina simples ajuda bastante.\n\nE se incomodar muito, procura ajuda profissional.\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #autocuidado",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-27T16:44:42.182Z"
     }
   ],
   "abastecer": {
@@ -2234,7 +2274,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-25T08:47:14.029Z"
+      "ultimaVez": "2026-12-27T16:44:42.182Z"
     },
     "portal": {
       "ativa": true,
@@ -2342,7 +2382,7 @@
         }
       },
       "novidadesDesde": "2026-10-20T19:47:55.233Z",
-      "ultimaVez": "2026-12-26T15:58:17.473Z",
+      "ultimaVez": "2026-12-27T16:44:42.182Z",
       "ultimoResultado": "171 indicações lidas; 0 ideia(s) nova(s)."
     }
   }
