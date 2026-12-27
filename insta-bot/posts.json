@@ -1709,6 +1709,38 @@
       "postado": false,
       "abastecidoEm": "2026-12-03T12:45:35.833Z",
       "criadoEm": "2026-12-25T08:47:15.961Z"
+    },
+    {
+      "id": "post129",
+      "tipo": "lista",
+      "kicker": "No portal",
+      "titulo": [
+        "Atendimento trans",
+        "em Alagoas"
+      ],
+      "subtitulo": "2 indicações da comunidade no estado",
+      "itens": [
+        {
+          "emoji": "🩺",
+          "titulo": "Cirurgiões (mastectomia): 2",
+          "texto": "Maceió"
+        },
+        {
+          "emoji": "✅",
+          "titulo": "2 atendem pelo SUS",
+          "texto": "Entre as indicações do estado"
+        }
+      ],
+      "destaque": {
+        "forte": "Indicações feitas pela comunidade.",
+        "texto": "Confirme o contato antes de ir."
+      },
+      "legenda": "Procurando atendimento trans em Alagoas? 📍\n\nO portal reúne 2 indicações no estado, feitas pela própria comunidade:\n🩺 Cirurgiões (mastectomia): 2\n✅ 2 atendem pelo SUS\n\nContatos e convênios podem mudar: confirme direto com o serviço antes de ir.\n\nConhece um serviço que não está no portal? Indica lá 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #ambulatoriotrans",
+      "portalChave": "portal-uf-AL",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-11-13T19:36:15.529Z",
+      "criadoEm": "2026-12-27T16:44:45.111Z"
     }
   ],
   "rascunhosAuto": {
@@ -1716,7 +1748,7 @@
     "aCadaDias": 2,
     "quantidade": 1,
     "aprovar": false,
-    "ultimaVez": "2026-12-25T08:47:15.961Z"
+    "ultimaVez": "2026-12-27T16:44:45.111Z"
   },
   "agenda": {
     "dias": [
