@@ -2267,6 +2267,45 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-27T16:44:42.182Z"
+    },
+    {
+      "id": "reserva-022",
+      "tipo": "lista",
+      "kicker": "Voz",
+      "titulo": [
+        "Cuidando",
+        "da voz"
+      ],
+      "itens": [
+        {
+          "emoji": "💧",
+          "titulo": "Hidrate-se",
+          "texto": "A voz agradece"
+        },
+        {
+          "emoji": "🗣️",
+          "titulo": "Não force pra engrossar",
+          "texto": "Forçar pode machucar"
+        },
+        {
+          "emoji": "🎤",
+          "titulo": "Fonoaudiólogo",
+          "texto": "Ajuda a usar a voz com conforto"
+        },
+        {
+          "emoji": "⏳",
+          "titulo": "Cada voz no seu tempo",
+          "texto": "Sem comparação"
+        }
+      ],
+      "destaque": {
+        "forte": "Informação geral, não é orientação médica.",
+        "texto": "Procure um fonoaudiólogo."
+      },
+      "legenda": "A voz pode mudar com o tempo, e cada corpo tem o seu ritmo. Forçar o tom pode machucar as cordas vocais.\n\nUm fonoaudiólogo pode ajudar a encontrar uma voz confortável pra você.\n\nMe segue aí, galera 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #transicao",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-29T17:38:32.142Z"
     }
   ],
   "abastecer": {
@@ -2274,7 +2313,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-27T16:44:42.182Z"
+      "ultimaVez": "2026-12-29T17:38:32.142Z"
     },
     "portal": {
       "ativa": true,
@@ -2382,7 +2421,7 @@
         }
       },
       "novidadesDesde": "2026-10-20T19:47:55.233Z",
-      "ultimaVez": "2026-12-28T20:28:48.139Z",
+      "ultimaVez": "2026-12-29T17:38:32.142Z",
       "ultimoResultado": "171 indicações lidas; 0 ideia(s) nova(s)."
     }
   }
