@@ -2306,6 +2306,24 @@
       "aprovado": false,
       "postado": false,
       "abastecidoEm": "2026-12-29T17:38:32.142Z"
+    },
+    {
+      "id": "reserva-023",
+      "tipo": "capa",
+      "kicker": "Saúde",
+      "titulo": [
+        "Seu corpo,",
+        "seu cuidado"
+      ],
+      "subtitulo": "Exames preventivos dependem do seu corpo, não do seu gênero",
+      "destaque": {
+        "forte": "Converse com a sua equipe de saúde",
+        "texto": "sobre quais exames fazem sentido pra você."
+      },
+      "legenda": "Os exames preventivos levam em conta os órgãos que você tem, não o seu gênero. Converse com a sua equipe, sem vergonha, sobre o que faz sentido pra você.\n\nUm atendimento acolhedor faz toda a diferença. No portal tem profissionais indicados pela comunidade 🔗 Link na bio.\n\nMe segue aí, galera 💙\n\n#transmasc #homemtrans #transmasculino #transbrasil #saudetrans",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-12-31T22:58:33.741Z"
     }
   ],
   "abastecer": {
@@ -2313,7 +2331,7 @@
       "ativa": true,
       "aCadaDias": 2,
       "quantidade": 1,
-      "ultimaVez": "2026-12-29T17:38:32.142Z"
+      "ultimaVez": "2026-12-31T22:58:33.741Z"
     },
     "portal": {
       "ativa": true,
