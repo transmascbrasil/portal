@@ -1781,6 +1781,38 @@
       "postado": false,
       "abastecidoEm": "2026-12-05T18:32:05.511Z",
       "criadoEm": "2026-12-29T17:38:35.216Z"
+    },
+    {
+      "id": "post130",
+      "tipo": "lista",
+      "kicker": "No portal",
+      "titulo": [
+        "Atendimento trans",
+        "no Ceará"
+      ],
+      "subtitulo": "2 indicações da comunidade no estado",
+      "itens": [
+        {
+          "emoji": "🏥",
+          "titulo": "Ambulatórios trans: 2",
+          "texto": "Fortaleza"
+        },
+        {
+          "emoji": "✅",
+          "titulo": "2 atendem pelo SUS",
+          "texto": "Entre as indicações do estado"
+        }
+      ],
+      "destaque": {
+        "forte": "Indicações feitas pela comunidade.",
+        "texto": "Confirme o contato antes de ir."
+      },
+      "legenda": "Procurando atendimento trans no Ceará? 📍\n\nO portal reúne 2 indicações no estado, feitas pela própria comunidade:\n🏥 Ambulatórios trans: 2\n✅ 2 atendem pelo SUS\n\nContatos e convênios podem mudar: confirme direto com o serviço antes de ir.\n\nConhece um serviço que não está no portal? Indica lá 💙\n\n🔗 Link na bio\n\n#transmasc #homemtrans #transmasculino #transbrasil #ambulatoriotrans",
+      "portalChave": "portal-uf-CE",
+      "aprovado": false,
+      "postado": false,
+      "abastecidoEm": "2026-11-13T19:36:15.529Z",
+      "criadoEm": "2026-12-31T22:58:36.245Z"
     }
   ],
   "rascunhosAuto": {
@@ -1788,7 +1820,7 @@
     "aCadaDias": 2,
     "quantidade": 1,
     "aprovar": false,
-    "ultimaVez": "2026-12-29T17:38:35.216Z"
+    "ultimaVez": "2026-12-31T22:58:36.245Z"
   },
   "agenda": {
     "dias": [
